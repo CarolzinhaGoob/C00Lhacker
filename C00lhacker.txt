@@ -1,0 +1,222 @@
+-- LocalScript em StarterPlayerScripts
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+-- Criar ScreenGui
+local gui = Instance.new("ScreenGui")
+gui.Name = "AdminGui"
+gui.ResetOnSpawn = false
+gui.Parent = player:WaitForChild("PlayerGui")
+
+-- Criar Frame principal
+local frame = Instance.new("Frame", gui)
+frame.Size = UDim2.new(0, 300, 0, 420)
+frame.Position = UDim2.new(0.3, 0, 0.2, 0)
+frame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+frame.BorderSizePixel = 4
+frame.BorderColor3 = Color3.fromRGB(255, 255, 0)
+frame.Active = true
+frame.Draggable = true
+
+-- Título
+local title = Instance.new("TextLabel", frame)
+title.Size = UDim2.new(1, 0, 0, 40)
+title.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+title.BorderSizePixel = 2
+title.BorderColor3 = Color3.fromRGB(255, 255, 0)
+title.Text = "C00lHacker v1 -- by Carolzinha_Goob"
+title.TextColor3 = Color3.fromRGB(255, 255, 0)
+title.Font = Enum.Font.Arcade
+title.TextSize = 20
+
+-- Área rolável
+local scrolling = Instance.new("ScrollingFrame", frame)
+scrolling.Size = UDim2.new(1, 0, 1, -40)
+scrolling.Position = UDim2.new(0, 0, 0, 40)
+scrolling.CanvasSize = UDim2.new(0, 0, 10, 0)
+scrolling.ScrollBarThickness = 6
+scrolling.BackgroundTransparency = 1
+
+local layout = Instance.new("UIListLayout", scrolling)
+layout.SortOrder = Enum.SortOrder.LayoutOrder
+layout.Padding = UDim.new(0, 4)
+
+-- Função para criar botões
+local function addButton(name, callback)
+	local btn = Instance.new("TextButton", scrolling)
+	btn.Size = UDim2.new(1, -10, 0, 40)
+	btn.Position = UDim2.new(0, 5, 0, 0)
+	btn.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+	btn.BorderSizePixel = 2
+	btn.BorderColor3 = Color3.fromRGB(255, 255, 0)
+	btn.Text = name
+	btn.TextColor3 = Color3.fromRGB(255, 255, 255)
+	btn.Font = Enum.Font.Arcade
+	btn.TextSize = 18
+	btn.MouseButton1Click:Connect(callback)
+end
+
+-- Botões prontos (você coloca seu código dentro das funções)
+addButton("Faca v4", function()
+	-- Coloque aqui o código do Botão 1
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/retpirato/Roblox-Scripts/refs/heads/master/Grab%20Knife%20V4.lua"))()
+end)
+
+addButton("Server admin", function()
+	-- Coloque aqui o código do Botão 2
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/gObl00x/Pendulum-Fixed-AND-Others-Scripts/refs/heads/main/Server%20Admin"))()
+end)
+
+addButton("Sin dragon", function()
+	-- Coloque aqui o código do Botão 3
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/gObl00x/Pendulum-Fixed-AND-Others-Scripts/refs/heads/main/Sin%20Dragon"))()
+end)
+
+addButton("Infinite Yield", function()
+	-- Coloque aqui o código do Botão 4
+	loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()
+end)
+
+addButton("Dual Ultima", function()
+	-- Coloque aqui o código do Botão 5
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/gObl00x/Pendulum-Fixed-AND-Others-Scripts/refs/heads/main/Dual%20Ultima%20RB%20Swords"))()
+end)
+
+addButton("Xester", function()
+	-- Coloque aqui o código do Botão 6
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/ilikeices/script/refs/heads/main/xr.luau"))()
+end)
+
+addButton("Fly", function()
+	-- Coloque aqui o código do Botão 7
+
+	--enjoy!
+	repeat task.wait()
+		task.spawn(function()
+			loadstring(game:HttpGet("https://raw.githubusercontent.com/Breadido/upiversal/main/Universal%20Fly%20GUI.lua"))()
+		end)
+	until game:IsLoaded()
+
+end)
+
+addButton("John doe", function()
+	-- Coloque aqui o código do Botão 8
+	loadstring(game:HttpGet("https://rawscripts.net/raw/Client-Replication-John-doe-up-by-gojohdkaisenkt-34198"))()
+end)
+
+addButton("Soul Reaper", function()
+	-- Coloque aqui o código do Botão 9
+loadstring(game:HttpGet("https://raw.githubusercontent.com/CarolzinhaGoob/Soul-Reaper/refs/heads/main/SoulReaper.lua"))()
+end)
+
+addButton("C00lkid clan GUI", function()
+	-- Coloque aqui o código do Botão 10
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/cfsmi2/c00lguiv1/refs/heads/main/Main.lua", true))()
+end)
+
+addButton("Skybox Carolzinha World tour", function()
+	-- Coloque aqui o código do Botão 11
+loadstring(game:HttpGet("https://raw.githubusercontent.com/CarolzinhaGoob/Sky-box-Carolzinha_Word-Tour/refs/heads/main/SkyboxModifikerCarolzinhaGoobWorldTour.lua"))()
+end)
+
+addButton("esp Players", function()
+	-- Coloque aqui o código do Botão 12
+	loadstring(game:HttpGet("https://pastebin.com/raw/UjQdA2ZD"))() -- target info
+	loadstring(game:HttpGet("https://pastebin.com/raw/A3UTwPxq"))() -- esp maybe bugs
+end)
+
+addButton("Palhaço Sequestrador", function()
+        --Coloque aqui o código do Botão 13
+    loadstring(game:HttpGet('https://pastebin.com/raw/vP2D2vnC'))()
+end)
+
+addButton("Susto de Carolzinha_Goob", function()
+	-- Coloque aqui o código do Botão 14
+loadstring(game:HttpGet("https://raw.githubusercontent.com/CarolzinhaGoob/JupscareCarolzinha_Goob/refs/heads/main/JupsmcareCarolzinhaGoob.lua"))()
+end)
+
+addButton("Poly Goner", function()
+--Código Botão 15
+loadstring(game:HttpGet("https://raw.githubusercontent.com/CarolzinhaGoob/Poly-Goner/refs/heads/main/PolyGoner.lua"))()
+end)
+
+addButton("Mr Bye Bye", function()
+--Código Botão 16
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gObl00x/My-Converts/refs/heads/main/Mr.Bye%20Bye.lua"))()
+end)
+
+addButton("C00lkidd 2025 executor", function()
+--Código Botão 17
+loadstring(game:HttpGet("https://raw.githubusercontent.com/GOJO07775/C00lkiddK1ng-GUI/bb47ccdd3540216eae52b96569bf17671f0ea41d/C00lkiddK1ng%20GUI", true))()
+end)
+
+addButton("Hands", function()
+--Código Botão 18
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/hand"))()
+end)
+
+addButton("C00lclan v2", function()
+--Código Botão 19
+loadstring(game:HttpGet("https://pastebin.com/raw/14EU4i8n",true))()
+end)
+
+addButton("Aimbot Universal", function()
+--Código Botão 20
+loadstring(game:HttpGet("https://raw.githubusercontent.com/CarolzinhaGoob/AimbotCarolzinhaGoob/refs/heads/main/AimbotUniversal.lua"))()
+end)
+
+addButton("Chara Ultimate", function()
+--Código Botão 21
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ian49972/SCRIPTS/refs/heads/main/Chara"))()
+end)
+
+addButton("Motorcycle Invisible", function()
+--Código Botão 22
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RHHJDJGDFJJHDFGJDGHDJHJFUHJFHUFJFHJFH/men-hub-no-fe/refs/heads/main/FreeBikeMotoScript"))()
+end)
+
+addButton("Motorcycle Invisible v2", function()
+--Código Botão 23
+loadstring(game:HttpGet("https://raw.githubusercontent.com/c00lhaxOFFICAL/Femotorcycleremake/refs/heads/main/FEMOTORCYCLEV2"))()
+end)
+
+addButton("Fly aura Not FE", function()
+--Código Botão 24
+loadstring(game:HttpGet("https://raw.githubusercontent.com/CarolzinhaGoob/Fly-aura/refs/heads/main/FlyAura.lua"))()
+end)
+
+addButton("C00lkidd animation Not FE", function()
+--Código Botão 25
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Fe-ProjectR/FE-Forsaken/refs/heads/main/C00LKIDD%20forsaken%20FINALE.txt"))()
+end)
+
+addButton("Fake body", function()
+--Código Botão 26
+loadstring(game:HttpGet(('https://pastebin.com/raw/jHGVauVX'),true))()
+end)
+
+addButton("Fly Universal", function()
+--Código Botão 27
+loadstring(game:HttpGet("https://pastebin.com/raw/dSzfU5iB"))()
+end)
+
+addButton("Freak Dance", function()
+--Código Botão 28
+local plr = game.Players.LocalPlayer
+local hum = plr.Character.Humanoid
+local Anim = Instance.new("Animation")
+Anim.AnimationId = "rbxassetid://161099825"
+local track = hum:LoadAnimation(Anim)
+track:Play()
+track:AdjustSpeed(1)
+end)
+
+addButton("Fake body", function()
+--Código Botão 29
+loadstring(game:HttpGet(('https://pastebin.com/raw/jHGVauVX'),true))()
+end)
+
+addButton("Solitude", function()
+--Código Botão 30
+loadstring(game:HttpGet("https://pastebin.com/raw/ieJZauwd"))()
+end)
